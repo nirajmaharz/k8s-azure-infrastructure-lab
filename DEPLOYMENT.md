@@ -380,7 +380,7 @@ Access Kibana at: `http://<CONTROL_PLANE_IP>:30001`
 - Username: `elastic`
 - Password: output from above command
 
-![alt text](images/kibana.png)
+![alt text](images/Kibana.png)
 
 ## Step 10: Install Filebeat
 
