@@ -1,0 +1,9 @@
+- name: Configure auto shutdown on VMs
+  hosts: all
+  become: yes
+  tasks:
+    - name: Schedule auto shutdown after 1 hour
+      cron:
+        name: "auto shutdown after 1 hour"
+        special_time: reboot
+        job: "sleep 3600 && shutdown -h now"
