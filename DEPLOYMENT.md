@@ -558,6 +558,8 @@ Kubernetes / Compute Resources / Pod
 Kubernetes / Compute Resources / Namespace
 ![alt text](images/image-2.png)
 
+![alt text](image-6.png)
+
 
 ## Final Verification
 

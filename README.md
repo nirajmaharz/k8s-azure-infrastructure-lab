@@ -1,4 +1,3 @@
-````markdown
 # Kubernetes Infrastructure Automation on Azure
 
 End-to-end infrastructure automation project deploying a multi-node Kubernetes cluster on Azure using Ansible and Kubespray, with a full observability stack including ELK and Prometheus/Grafana.
@@ -48,8 +47,8 @@ Local Machine (Ubuntu)
 
 ## Documentation
 
-- 📖 [Deployment Guide](DEPLOYMENT.md) — Step-by-step installation and configuration
-- 🔧 [Troubleshooting](TROUBLESHOOTING.md) — Common issues and fixes
+- 📖 [Deployment Guide](DEPLOYMENT.md) - Step-by-step installation and configuration
+- 🔧 [Troubleshooting](TROUBLESHOOTING.md) - Common issues and fixes
 
 ---
 
@@ -78,5 +77,3 @@ Local Machine (Ubuntu)
 | Prometheus | monitoring | Kubernetes metrics scraping |
 | Grafana | monitoring | Metrics dashboards and alerting |
 ````
-
-Make sure your files are named exactly `DEPLOYMENT.md` and `TROUBLESHOOTING.md` in the same repo for the links to work.
